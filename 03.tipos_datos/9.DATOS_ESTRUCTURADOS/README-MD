@@ -1,0 +1,35 @@
+# datos estructurados
+## listas
+### creacion de listas
+'''python
+# creando una lista vacia
+lista:list=[] #lista vacia
+# lista numerica
+# ojon. los elementos de una lista se separan por comas
+lista_numerica_list[int]=¨[3,8,4] # listas de numeros enteros
+listas_num_mixto:list¨[int|float]=[3.6,7,.7]
+# lista de texto 
+amigos :list[str]=[´eduardo´,´kevin´]
+# lista mixta
+list_mixta:list=[´pedro´,20,false,1.67]
+'''
+### acceder y modificar elementos de una lista
+para poder acceder a un elementos de la lista trabajamos con los indices que python le asigna a cada elemento tenemos:
+-los indices positivos (comienzan de 0y van de izquierda a derecha)
+_los indices negativos (comienzan de -1 y van de derecha aizquierda)
+con estos indices podemos acceder al valor del elemento y ta,bien podremos modificarlos.
+tenemos dos formas de acceder a los elementos:
+-por indice(posicion)
+-por rango(slicing)
+'''python
+frutas:list[str]=['🍎','🍒','🍐','🍌']
+# posicion o indice
+# acceder al tercer elemento
+print(frutas[2])
+# acceder al 2 elementos por su indice negativo
+print(frutas[-3])
+# acceder por rango 
+
+'''
+## diccionarios
+
